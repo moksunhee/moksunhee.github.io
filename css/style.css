@@ -1,0 +1,200 @@
+body {
+  background: #ffffff;
+  color: #333333;
+}
+
+body,
+ul,
+li {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.container {
+  width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  background-color: #a1a1a1a1;
+}
+
+/* ----header: 로고/메뉴--- */
+.hd_con {
+  height: 100px;
+  display: flex;
+}
+.hd_con > .logo_box {
+  width: 200px;
+  background-color: #d1d1d1;
+}
+
+.hd_con > .logo_box > a {
+  display: flex;
+  height: 100%;
+  align-items: center;
+}
+
+.hd_con > .logo_box img {
+  display: block;
+}
+
+.hd_con > .menu {
+  display: flex;
+  align-items: center;
+  justify-content: end;
+  flex-grow: 1;
+  flex-basis: 0;
+  padding-right: 20px;
+  z-index: 1;
+}
+.hd_con > .menu > ul {
+  /* display: none; */
+  display: flex;
+}
+
+.hd_con > .menu > ul > li {
+  height: 60px;
+  width: 120px;
+}
+
+.hd_con > .menu > ul > li > a {
+  background-color: rgb(4, 0, 65);
+  display: flex;
+  width: 100%;
+  height: 100%;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+}
+
+.hd_con > .menu > ul > li > a:hover {
+  background-color: antiquewhite;
+  color: rgb(4, 0, 65);
+  font-weight: 600;
+}
+
+.hd_con .submenu {
+  background-color: #fff;
+  display: none;
+}
+
+.hd_con .submenu a {
+  display: block;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  text-align: center;
+}
+
+.hd_con .submenu a:hover {
+  background-color: rgb(44, 34, 180);
+  color: #fff;
+}
+
+/* ----main: 이미지슬라이드/콘텐츠--- */
+.img-slide {
+  background-color: #b1b1b1;
+  height: 300px;
+  overflow: hidden;
+}
+
+.img-slide > .slide_list {
+  height: 900px;
+}
+
+.img-slide > .slide_list > li {
+  height: 300px;
+  position: relative;
+}
+
+.img-slide img {
+  display: block;
+  width: 1200px;
+}
+
+.img-slide span {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translateX(-50%) translateY(-50%);
+  background-color: rgba(0, 0, 0, 0.5);
+  color: #fff;
+  display: block;
+  width: 100%;
+  font-size: 30px;
+  font-weight: 600;
+  padding-top: 50px;
+  padding-bottom: 50px;
+  text-align: center;
+}
+
+.m_con > .contents {
+  background-color: #c1c1c1;
+  height: 200px;
+  display: flex;
+}
+
+.tab_menu {
+  background-color: orange;
+  flex-grow: 1;
+  flex-basis: 0;
+}
+
+
+
+.contents > .banner {
+  background-color: pink;
+  flex-grow: 1;
+  flex-basis: 0;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.contents > .banner img {
+  height: 180px;
+  display: block;
+}
+
+.banner span,
+.short-cut span {
+    
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translateX(-50%) translateY(-50%);
+  color: #fff;
+  font-weight: 600;
+  font-size: 20px;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: block;
+  width: 200px;
+  height: 30px;
+  text-align: center;
+}
+
+.contents > .short-cut {
+  background-color: aqua;
+  flex-grow: 1;
+  flex-basis: 0;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.contents > .short-cut img {
+  height: 180px;
+  display: block;
+}
+
+/* ----footer: 로고/카피라이트/sns--- */
+
+.ft_con {
+  height: 100px;
+}
